@@ -1,0 +1,190 @@
+{
+  "use": "Independent unit checks only. Never load as demo data. Numeric expectations checked against FOCUS core functions.",
+  "source": "JaredVogler2/FOCUS_FGI_OPUS5.6@275caae710d13719a711cff8c026603b5552e9e0",
+  "minutes_columns": [
+    "planned",
+    "relieved",
+    "earned",
+    "part_effort",
+    "extra_effort"
+  ],
+  "individual": [
+    {
+      "minutes": [
+        6000,
+        600,
+        4320,
+        180,
+        360
+      ],
+      "expected": {
+        "filled": 360,
+        "score": 86.0,
+        "for_work": 54.0,
+        "for_plan": 32.0
+      }
+    },
+    {
+      "minutes": [
+        2000,
+        0,
+        1799,
+        0,
+        0
+      ],
+      "expected": {
+        "filled": 0,
+        "score": 90.0,
+        "for_work": 54.0,
+        "for_plan": 36.0
+      }
+    },
+    {
+      "minutes": [
+        400,
+        400,
+        0,
+        0,
+        180
+      ],
+      "expected": {
+        "filled": 0,
+        "score": null,
+        "for_work": null,
+        "for_plan": null
+      }
+    },
+    {
+      "minutes": [
+        1000,
+        0,
+        1000,
+        0,
+        500
+      ],
+      "expected": {
+        "filled": 0,
+        "score": 100.0,
+        "for_work": 60.0,
+        "for_plan": 40.0
+      }
+    },
+    {
+      "minutes": [
+        3000,
+        0,
+        1500,
+        0,
+        0
+      ],
+      "expected": {
+        "filled": 0,
+        "score": 50.0,
+        "for_work": 30.0,
+        "for_plan": 20.0
+      }
+    },
+    {
+      "minutes": [
+        1000,
+        0,
+        0,
+        500,
+        500
+      ],
+      "expected": {
+        "filled": 500,
+        "score": 60.0,
+        "for_work": 60.0,
+        "for_plan": 0.0
+      }
+    }
+  ],
+  "rollup": {
+    "rows": "Take the last three individual rows as A, B, C in that order. X contains A and B. Y contains C. M contains X and Y.",
+    "expected": {
+      "X": {
+        "filled": 0,
+        "score": 62.5,
+        "for_work": 37.5,
+        "for_plan": 25.0
+      },
+      "Y": {
+        "filled": 500,
+        "score": 60.0,
+        "for_work": 60.0,
+        "for_plan": 0.0
+      },
+      "M": {
+        "filled": 500,
+        "score": 62.0,
+        "for_work": 42.0,
+        "for_plan": 20.0
+      }
+    },
+    "effect": {
+      "A_on_X": 12.5,
+      "B_on_X": -37.5,
+      "C_on_Y": null,
+      "X_on_M": 2.0,
+      "Y_on_M": -0.5
+    },
+    "additive_points": {
+      "A_on_X": 25,
+      "B_on_X": 37.5,
+      "C_on_Y": 60,
+      "X_on_M": 50,
+      "Y_on_M": 12
+    }
+  },
+  "economics": {
+    "handoff_minutes": 60,
+    "bands_late_days_and_rate_per_day": [
+      [
+        0,
+        60000
+      ],
+      [
+        7,
+        96000
+      ]
+    ],
+    "cases": [
+      {
+        "finish_min_from_due": -90,
+        "late_minutes": 0,
+        "display_cost": 0
+      },
+      {
+        "finish_min_from_due": -60,
+        "late_minutes": 0,
+        "display_cost": 0
+      },
+      {
+        "finish_min_from_due": 0,
+        "late_minutes": 60,
+        "display_cost": 2500
+      },
+      {
+        "finish_min_from_due": 10020,
+        "late_minutes": 10080,
+        "display_cost": 420000
+      },
+      {
+        "finish_min_from_due": 10740,
+        "late_minutes": 10800,
+        "display_cost": 468000
+      },
+      {
+        "finish_min_from_due": 11460,
+        "late_minutes": 11520,
+        "display_cost": 516000
+      },
+      {
+        "finish_min_from_due": null,
+        "late_minutes": null,
+        "display_cost": null
+      }
+    ]
+  }
+}
