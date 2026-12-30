@@ -6,11 +6,13 @@ Open a task in `JaredVogler2/FOCUS_FGI_OPUS5.6`. Paste the following instruction
 Implement Dreamliner Derby — Race to Plan with Hangar Heroes directly in
 JaredVogler2/FOCUS_FGI_OPUS5.6 on a feature branch or assigned worktree.
 
-Use JaredVogler2/Concept_2D_1 as a read-only reference. Retrieve
+Use JaredVogler2/Concept_2D_1 as a read-only reference at commit
+74465b18f3b135e44bdbf31d49244025e93e013b. Retrieve
 Dreamliner_Derby_Codex_Prompt.md, ART_NOTES.md, art/, reference/
-and parity_cases.json from a single revision, or extract the attached
-Dreamliner_Derby_Codex_Kit.zip outside the app bundle. Read the full
-prompt and follow it through implementation, testing and filming.
+and parity_cases.json from that revision or extract the kit ZIP
+outside the app bundle. The direct kit URL is
+https://raw.githubusercontent.com/JaredVogler2/Concept_2D_1/74465b18f3b135e44bdbf31d49244025e93e013b/Dreamliner_Derby_Codex_Kit.zip
+Read the full prompt and follow it through implementation, testing and filming.
 Record both source revisions. Keep the reference repo unchanged.
 
 Add More → Results → Dreamliner Derby, #/derby and #/derby?tv=1
